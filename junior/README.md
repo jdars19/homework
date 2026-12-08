@@ -58,3 +58,11 @@ and pull request triggers, and ensure a script failure fails the workflow.
 
 Stop after approximately one hour. If anything remains unresolved, submit
 your progress, what you tried, and what you would investigate next.
+
+
+For task 1:
+I found an incorrect variable name, one special character causing one of the echo commands to fail and another typo for another echo command
+
+On task 2: 
+Appending a up full relative path to the conf file helps to fix the issue
+Missing config file produces a meaningful error and exit code 1
