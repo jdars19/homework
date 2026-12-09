@@ -24,4 +24,4 @@ jobs:
         working-directory: ./junior
         env:
           repo_root: .
-        run: bash task-2-configuration/check-service.sh
+        run: bash task-2-configuration/show-service.sh
