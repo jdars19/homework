@@ -17,4 +17,4 @@ combined_count=$((bytes_count + bytes_base64_count))
 echo "Combined count: $combined_count" #deleted special character
 echo "Bytes count: $bytes_count" 
 echo "Bytes base64: $bytes_base64" #fixed variable name
-ehho "Bytes base64 count: $bytes_base64_count" #fixed echo typo
+echo "Bytes base64 count: $bytes_base64_count" #fixed echo typo
